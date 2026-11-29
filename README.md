@@ -73,9 +73,9 @@
 ### ⏱️ WakaTime Development Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-163%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-123%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-130%20hrs%2035%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
@@ -94,21 +94,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                618 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
-🌆 Daytime                2131 commits        ███████████░░░░░░░░░░░░░░   43.20 % 
-🌃 Evening                1708 commits        █████████░░░░░░░░░░░░░░░░   34.62 % 
-🌙 Night                  476 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+🌞 Morning                622 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+🌆 Daytime                2132 commits        ███████████░░░░░░░░░░░░░░   42.85 % 
+🌃 Evening                1737 commits        █████████░░░░░░░░░░░░░░░░   34.91 % 
+🌙 Night                  484 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   625 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Tuesday                  1039 commits        █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
-Wednesday                847 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-Thursday                 811 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.44 % 
-Friday                   443 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-Saturday                 676 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
-Sunday                   492 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
+Monday                   631 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+Tuesday                  1057 commits        █████░░░░░░░░░░░░░░░░░░░░   21.25 % 
+Wednesday                852 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
+Thursday                 815 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+Friday                   444 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+Saturday                 676 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Sunday                   500 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
 ```
 
 
@@ -118,47 +118,43 @@ Sunday                   492 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-TypeScript               4 hrs 36 mins       ████████████░░░░░░░░░░░░░   46.77 % 
-Python                   2 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   24.40 % 
-Markdown                 1 hr 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-CSS                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
-JSON                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
+Python                   6 hrs 51 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
+TypeScript               5 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   35.28 % 
+Markdown                 1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
+CSS                      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+TOML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 2 mins        █████████████░░░░░░░░░░░░   51.04 % 
-Claude Code              4 hrs 47 mins       ████████████░░░░░░░░░░░░░   48.49 % 
-Antigravity IDE          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Claude Code              9 hrs 26 mins       ███████████████░░░░░░░░░░   61.65 % 
+VS Code                  5 hrs 52 mins       ██████████░░░░░░░░░░░░░░░   38.35 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              9 hrs 43 mins       █████████████████████████   98.56 % 
-jotform-dump             6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-url-magic                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-scripts                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+tlg-web-app              15 hrs 19 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  9 hrs 51 mins       █████████████████████████   100.00 % 
+Windows                  15 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 24 mins (85.22%)
+⏱ AI Coding Time: 14 hrs 5 mins (91.98%)
 
-✍️ 2,942 lines written by AI, 37 lines written by hand (98.76% AI-written)
+✍️ 4,404 lines written by AI, 76 lines written by hand (98.3% AI-written)
 
-🔤 2,187,223 Input Tokens, 383,008 Output Tokens
+🔤 3,069,932 Input Tokens, 615,286 Output Tokens
 
-💵 $38.89 Estimated AI Cost This Week
+💵 $62.70 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 116 AI Prompts
+🧠 7 AI Sessions, 160 AI Prompts
 
-Opus                     3,466 lines         █████████████████████████   100.00 % 
+Opus                     5,296 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.76% of written lines came from AI
-📝 Concise Prompter — average 380 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
-🚀 High AI Trust — 1.08% of changed lines were hand-edited
+🤖 AI-Driven — 98.3% of written lines came from AI
+📝 Concise Prompter — average 462 characters per prompt
+🔁 Iterative Prompter — average 23 prompts per session
+🚀 High AI Trust — 1.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -178,5 +174,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 14:51:01 UTC
+ Last Updated on 29/11/2026 22:26:27 UTC
 <!--END_SECTION:waka-->
