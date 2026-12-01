@@ -77,11 +77,11 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-131%20hrs%2014%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 58.6 kB Used in GitHub's Storage 
+> 📦 58.7 kB Used in GitHub's Storage 
  > 
 > 🏆 599 Contributions in the Year 2026
  > 
@@ -95,20 +95,20 @@
 
 ```text
 🌞 Morning                626 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-🌆 Daytime                2133 commits        ███████████░░░░░░░░░░░░░░   42.57 % 
-🌃 Evening                1760 commits        █████████░░░░░░░░░░░░░░░░   35.12 % 
-🌙 Night                  492 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+🌆 Daytime                2133 commits        ███████████░░░░░░░░░░░░░░   42.55 % 
+🌃 Evening                1760 commits        █████████░░░░░░░░░░░░░░░░   35.11 % 
+🌙 Night                  494 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
 Monday                   637 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
-Tuesday                  1075 commits        █████░░░░░░░░░░░░░░░░░░░░   21.45 % 
+Tuesday                  1077 commits        █████░░░░░░░░░░░░░░░░░░░░   21.48 % 
 Wednesday                857 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
 Thursday                 819 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
 Friday                   445 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-Saturday                 676 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-Sunday                   502 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+Saturday                 676 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+Sunday                   502 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
 ```
 
 
@@ -118,43 +118,43 @@ Sunday                   502 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Python                   6 hrs 51 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
-TypeScript               5 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   35.28 % 
-Markdown                 1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
-CSS                      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
-TOML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Python                   6 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   41.42 % 
+TypeScript               5 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   36.66 % 
+Markdown                 1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
+CSS                      1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+TOML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 26 mins       ███████████████░░░░░░░░░░   61.65 % 
-VS Code                  5 hrs 52 mins       ██████████░░░░░░░░░░░░░░░   38.35 % 
+Claude Code              9 hrs 9 mins        ███████████████░░░░░░░░░░   61.63 % 
+VS Code                  5 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   38.37 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              15 hrs 19 mins      █████████████████████████   100.00 % 
+tlg-web-app              14 hrs 52 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  15 hrs 19 mins      █████████████████████████   100.00 % 
+Windows                  14 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 5 mins (91.98%)
+⏱ AI Coding Time: 13 hrs 37 mins (91.63%)
 
-✍️ 4,404 lines written by AI, 76 lines written by hand (98.3% AI-written)
+✍️ 3,592 lines written by AI, 76 lines written by hand (97.93% AI-written)
 
-🔤 3,069,932 Input Tokens, 615,286 Output Tokens
+🔤 3,767,384 Input Tokens, 566,839 Output Tokens
 
-💵 $62.70 Estimated AI Cost This Week
+💵 $63.16 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 160 AI Prompts
+🧠 8 AI Sessions, 157 AI Prompts
 
-Opus                     5,296 lines         █████████████████████████   100.00 % 
+Opus                     4,307 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.3% of written lines came from AI
-📝 Concise Prompter — average 462 characters per prompt
-🔁 Iterative Prompter — average 23 prompts per session
-🚀 High AI Trust — 1.43% of changed lines were hand-edited
+🤖 AI-Driven — 97.93% of written lines came from AI
+📝 Concise Prompter — average 467 characters per prompt
+🔁 Iterative Prompter — average 20 prompts per session
+🚀 High AI Trust — 1.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -174,5 +174,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 17:56:01 UTC
+ Last Updated on 01/12/2026 08:14:55 UTC
 <!--END_SECTION:waka-->
