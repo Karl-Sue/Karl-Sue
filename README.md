@@ -73,9 +73,9 @@
 ### ⏱️ WakaTime Development Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-175%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-176%20hrs%2054%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-140%20hrs%2010%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-141%20hrs%2019%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -118,46 +118,46 @@ Sunday                   506 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Markdown                 1 hr 53 mins        ██████████░░░░░░░░░░░░░░░   40.40 % 
-Python                   1 hr 11 mins        ██████░░░░░░░░░░░░░░░░░░░   25.57 % 
-TypeScript               34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
-Other                    24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
-CSS                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+Markdown                 2 hrs 15 mins       ████████████░░░░░░░░░░░░░   47.05 % 
+Python                   1 hr 33 mins        ████████░░░░░░░░░░░░░░░░░   32.38 % 
+TypeScript               24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
+CSS                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+Git Config               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 50 mins       ███████████████░░░░░░░░░░   60.41 % 
-Claude Code              1 hr 50 mins        ██████████░░░░░░░░░░░░░░░   39.24 % 
+VS Code                  2 hrs 38 mins       ██████████████░░░░░░░░░░░   55.05 % 
+Claude Code              2 hrs 8 mins        ███████████░░░░░░░░░░░░░░   44.61 % 
 Antigravity IDE          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              2 hrs 58 mins       ████████████████░░░░░░░░░   63.46 % 
-scalp-pulse              1 hr 42 mins        █████████░░░░░░░░░░░░░░░░   36.54 % 
+tlg-web-app              3 hrs 4 mins        ████████████████░░░░░░░░░   64.29 % 
+scalp-pulse              1 hr 42 mins        █████████░░░░░░░░░░░░░░░░   35.71 % 
 
 💻 Operating System: 
-Windows                  4 hrs 40 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 11 mins (68.36%)
+⏱ AI Coding Time: 3 hrs 13 mins (67.47%)
 
-✍️ 1,296 lines written by AI, 117 lines written by hand (91.72% AI-written)
+✍️ 1,402 lines written by AI, 114 lines written by hand (92.48% AI-written)
 
-🔤 1,295,686 Input Tokens, 136,443 Output Tokens
+🔤 812,738 Input Tokens, 157,471 Output Tokens
 
-💵 $20.59 Estimated AI Cost This Week
+💵 $19.46 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 41 AI Prompts
+🧠 4 AI Sessions, 34 AI Prompts
 
-Opus                     2,646 lines         █████████████████████████   100.00 % 
+Opus                     2,372 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.72% of written lines came from AI
-📄 Detailed Prompter — average 524 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 6.98% of changed lines were hand-edited
+🤖 AI-Driven — 92.48% of written lines came from AI
+📄 Detailed Prompter — average 618 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 7.72% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -177,5 +177,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 04:56:42 UTC
+ Last Updated on 10/12/2026 21:44:22 UTC
 <!--END_SECTION:waka-->
