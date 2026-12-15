@@ -94,21 +94,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                870 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
-🌆 Daytime                2444 commits        █████████░░░░░░░░░░░░░░░░   37.97 % 
-🌃 Evening                2416 commits        █████████░░░░░░░░░░░░░░░░   37.54 % 
-🌙 Night                  706 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+🌞 Morning                950 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+🌆 Daytime                2512 commits        █████████░░░░░░░░░░░░░░░░   36.58 % 
+🌃 Evening                2634 commits        ██████████░░░░░░░░░░░░░░░   38.35 % 
+🌙 Night                  772 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   867 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Tuesday                  1478 commits        ██████░░░░░░░░░░░░░░░░░░░   22.96 % 
-Wednesday                1049 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-Thursday                 1037 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
-Friday                   614 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
-Saturday                 803 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
-Sunday                   588 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+Monday                   931 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Tuesday                  1636 commits        ██████░░░░░░░░░░░░░░░░░░░   23.82 % 
+Wednesday                1089 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+Thursday                 1079 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+Friday                   676 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
+Saturday                 853 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Sunday                   604 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
 ```
 
 
@@ -118,46 +118,46 @@ Sunday                   588 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Python                   2 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   34.94 % 
-Markdown                 2 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   33.95 % 
-Docker                   46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
-YAML                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
-TypeScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Python                   2 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   35.46 % 
+Markdown                 2 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   34.57 % 
+Docker                   46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+YAML                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
+Git Config               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 23 mins       ██████████████░░░░░░░░░░░   55.65 % 
-Claude Code              3 hrs 28 mins       ███████████░░░░░░░░░░░░░░   44.14 % 
-Antigravity IDE          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+VS Code                  3 hrs 37 mins       ██████████████░░░░░░░░░░░   57.42 % 
+Claude Code              2 hrs 39 mins       ███████████░░░░░░░░░░░░░░   42.32 % 
+Antigravity IDE          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              6 hrs 8 mins        ████████████████████░░░░░   78.24 % 
-scalp-pulse              1 hr 42 mins        █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
+tlg-web-app              4 hrs 33 mins       ██████████████████░░░░░░░   72.75 % 
+scalp-pulse              1 hr 42 mins        ███████░░░░░░░░░░░░░░░░░░   27.25 % 
 
 💻 Operating System: 
-Windows                  7 hrs 51 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 52 mins (74.81%)
+⏱ AI Coding Time: 4 hrs 32 mins (72.43%)
 
-✍️ 1,860 lines written by AI, 125 lines written by hand (93.7% AI-written)
+✍️ 842 lines written by AI, 124 lines written by hand (87.16% AI-written)
 
-🔤 1,547,699 Input Tokens, 277,792 Output Tokens
+🔤 981,810 Input Tokens, 206,311 Output Tokens
 
-💵 $31.45 Estimated AI Cost This Week
+💵 $25.08 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 70 AI Prompts
+🧠 5 AI Sessions, 49 AI Prompts
 
-Opus                     2,851 lines         █████████████████████████   100.00 % 
+Opus                     1,808 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.7% of written lines came from AI
-📄 Detailed Prompter — average 679 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 8.8% of changed lines were hand-edited
+🤖 AI-Driven — 87.16% of written lines came from AI
+📄 Detailed Prompter — average 587 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 17.22% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -177,5 +177,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 16:41:58 UTC
+ Last Updated on 15/12/2026 13:39:39 UTC
 <!--END_SECTION:waka-->
