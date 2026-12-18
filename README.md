@@ -73,9 +73,9 @@
 ### ⏱️ WakaTime Development Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-184%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-186%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-148%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-149%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -118,46 +118,46 @@ Sunday                   622 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Python                   2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   32.02 % 
-Markdown                 2 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   27.22 % 
-TypeScript               55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Docker                   46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-YAML                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Markdown                 2 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   33.42 % 
+Python                   1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
+TypeScript               53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Docker                   46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+YAML                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 25 mins       █████████████░░░░░░░░░░░░   52.69 % 
-Claude Code              3 hrs 58 mins       ████████████░░░░░░░░░░░░░   47.31 % 
+VS Code                  3 hrs 57 mins       █████████████░░░░░░░░░░░░   50.66 % 
+Claude Code              3 hrs 51 mins       ████████████░░░░░░░░░░░░░   49.34 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              5 hrs 48 mins       █████████████████░░░░░░░░   69.23 % 
-url-magic                2 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   30.74 % 
+tlg-web-app              3 hrs 59 mins       █████████████░░░░░░░░░░░░   50.88 % 
+url-magic                3 hrs 50 mins       ████████████░░░░░░░░░░░░░   49.08 % 
 scalp-pulse              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 💻 Operating System: 
-Windows                  5 hrs 51 mins       █████████████████░░░░░░░░   69.70 % 
-Linux                    2 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   30.30 % 
+Windows                  4 hrs 19 mins       ██████████████░░░░░░░░░░░   55.21 % 
+Linux                    3 hrs 30 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 4 mins (84.17%)
+⏱ AI Coding Time: 6 hrs 24 mins (81.89%)
 
-✍️ 2,225 lines written by AI, 24 lines written by hand (98.93% AI-written)
+✍️ 1,871 lines written by AI, 23 lines written by hand (98.79% AI-written)
 
-🔤 1,337,114 Input Tokens, 276,778 Output Tokens
+🔤 918,401 Input Tokens, 205,686 Output Tokens
 
-💵 $23.24 Estimated AI Cost This Week
+💵 $14.69 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 99 AI Prompts
+🧠 6 AI Sessions, 100 AI Prompts
 
-Opus                     2,369 lines         █████████████████████████   100.00 % 
+Opus                     1,994 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.93% of written lines came from AI
-📄 Detailed Prompter — average 642 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 3.46% of changed lines were hand-edited
+🤖 AI-Driven — 98.79% of written lines came from AI
+📝 Concise Prompter — average 414 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
+🚀 High AI Trust — 4.46% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -177,5 +177,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 14:36:04 UTC
+ Last Updated on 18/12/2026 20:19:02 UTC
 <!--END_SECTION:waka-->
