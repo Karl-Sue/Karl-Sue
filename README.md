@@ -118,46 +118,46 @@ Sunday                   622 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Markdown                 2 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   33.42 % 
-Python                   1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-TypeScript               53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-Docker                   46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-YAML                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+Markdown                 2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   39.61 % 
+Python                   1 hr 22 mins        ██████░░░░░░░░░░░░░░░░░░░   22.07 % 
+TypeScript               53 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Bash                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
+JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 57 mins       █████████████░░░░░░░░░░░░   50.66 % 
-Claude Code              3 hrs 51 mins       ████████████░░░░░░░░░░░░░   49.34 % 
+Claude Code              3 hrs 17 mins       █████████████░░░░░░░░░░░░   52.92 % 
+VS Code                  2 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.08 % 
 
 🐱‍💻 Projects: 
-tlg-web-app              3 hrs 59 mins       █████████████░░░░░░░░░░░░   50.88 % 
-url-magic                3 hrs 50 mins       ████████████░░░░░░░░░░░░░   49.08 % 
-scalp-pulse              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+url-magic                3 hrs 50 mins       ███████████████░░░░░░░░░░   61.84 % 
+tlg-web-app              2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   38.11 % 
+scalp-pulse              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Windows                  4 hrs 19 mins       ██████████████░░░░░░░░░░░   55.21 % 
-Linux                    3 hrs 30 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
+Linux                    3 hrs 30 mins       ██████████████░░░░░░░░░░░   56.44 % 
+Windows                  2 hrs 42 mins       ███████████░░░░░░░░░░░░░░   43.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 24 mins (81.89%)
+⏱ AI Coding Time: 5 hrs 8 mins (82.77%)
 
-✍️ 1,871 lines written by AI, 23 lines written by hand (98.79% AI-written)
+✍️ 1,780 lines written by AI, 13 lines written by hand (99.27% AI-written)
 
-🔤 918,401 Input Tokens, 205,686 Output Tokens
+🔤 679,678 Input Tokens, 173,591 Output Tokens
 
-💵 $14.69 Estimated AI Cost This Week
+💵 $12.38 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 100 AI Prompts
+🧠 5 AI Sessions, 78 AI Prompts
 
-Opus                     1,994 lines         █████████████████████████   100.00 % 
+Opus                     1,903 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.79% of written lines came from AI
-📝 Concise Prompter — average 414 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
-🚀 High AI Trust — 4.46% of changed lines were hand-edited
+🤖 AI-Driven — 99.27% of written lines came from AI
+📝 Concise Prompter — average 492 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 1.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -177,5 +177,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 18:03:56 UTC
+ Last Updated on 19/12/2026 21:02:10 UTC
 <!--END_SECTION:waka-->
