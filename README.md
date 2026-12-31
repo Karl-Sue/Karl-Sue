@@ -73,9 +73,9 @@
 ### ⏱️ WakaTime Development Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-189%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-191%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-152%20hrs%2045%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-154%20hrs%2024%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -118,47 +118,47 @@ Sunday                   715 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Other                    47 mins             ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
-Terraform                36 mins             █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
-Markdown                 27 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-Git Config               24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-JSON                     21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Other                    57 mins             █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
+Markdown                 51 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
+Terraform                50 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
+HCL                      42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+JSON                     38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
 
 🔥 Editors: 
-Claude Code              1 hr 39 mins        █████████████░░░░░░░░░░░░   53.18 % 
-VS Code                  1 hr 20 mins        ███████████░░░░░░░░░░░░░░   43.32 % 
-Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+Claude Code              2 hrs 51 mins       ██████████████░░░░░░░░░░░   55.42 % 
+VS Code                  2 hrs 11 mins       ███████████░░░░░░░░░░░░░░   42.47 % 
+Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🐱‍💻 Projects: 
-url-magic                3 hrs 6 mins        █████████████████████████   100.00 % 
+url-magic                5 hrs 10 mins       █████████████████████████   100.00 % 
 Terminal                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 37 mins       █████████████████████░░░░   84.38 % 
-Windows                  22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
-WSL                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+Linux                    4 hrs 24 mins       █████████████████████░░░░   85.42 % 
+Windows                  38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
+WSL                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 58 mins (63.32%)
+⏱ AI Coding Time: 3 hrs 37 mins (70.04%)
 
-✍️ 91 lines written by AI, 9 lines written by hand (91.0% AI-written)
+✍️ 142 lines written by AI, 11 lines written by hand (92.81% AI-written)
 
-🔤 561,736 Input Tokens, 46,760 Output Tokens
+🔤 698,061 Input Tokens, 75,453 Output Tokens
 
-💵 $4.27 Estimated AI Cost This Week
+💵 $6.22 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 34 AI Prompts
+🧠 3 AI Sessions, 57 AI Prompts
 
-Opus                     91 lines            █████████████████████████   100.00 % 
+Opus                     143 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.0% of written lines came from AI
-📄 Detailed Prompter — average 893 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
-🚀 High AI Trust — 13.33% of changed lines were hand-edited
+🤖 AI-Driven — 92.81% of written lines came from AI
+📄 Detailed Prompter — average 866 characters per prompt
+🔁 Iterative Prompter — average 19 prompts per session
+🚀 High AI Trust — 10.62% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -178,5 +178,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 17:43:08 UTC
+ Last Updated on 31/12/2026 23:03:17 UTC
 <!--END_SECTION:waka-->
