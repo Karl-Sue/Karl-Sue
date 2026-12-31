@@ -118,31 +118,31 @@ Sunday                   697 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Australia/Perth
 
 💬 Programming Languages: 
-Other                    47 mins             ███████░░░░░░░░░░░░░░░░░░   26.63 % 
-Terraform                36 mins             █████░░░░░░░░░░░░░░░░░░░░   20.67 % 
-Markdown                 27 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
-JSON                     20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
-Git Config               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+Other                    47 mins             ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
+Terraform                36 mins             █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+Markdown                 27 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
+Git Config               24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+JSON                     21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
 
 🔥 Editors: 
-Claude Code              1 hr 39 mins        ██████████████░░░░░░░░░░░   55.66 % 
-VS Code                  1 hr 12 mins        ██████████░░░░░░░░░░░░░░░   40.67 % 
-Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+Claude Code              1 hr 39 mins        █████████████░░░░░░░░░░░░   53.18 % 
+VS Code                  1 hr 20 mins        ███████████░░░░░░░░░░░░░░   43.32 % 
+Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
 
 🐱‍💻 Projects: 
-url-magic                2 hrs 58 mins       █████████████████████████   100.00 % 
+url-magic                3 hrs 6 mins        █████████████████████████   100.00 % 
 Terminal                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 35 mins       ██████████████████████░░░   87.25 % 
-Windows                  16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
-WSL                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+Linux                    2 hrs 37 mins       █████████████████████░░░░   84.38 % 
+Windows                  22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
+WSL                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 58 mins (66.27%)
+⏱ AI Coding Time: 1 hr 58 mins (63.32%)
 
 ✍️ 91 lines written by AI, 9 lines written by hand (91.0% AI-written)
 
@@ -178,5 +178,5 @@ Java                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Karl-Sue/Karl-Sue/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 18:58:06 UTC
+ Last Updated on 31/12/2026 00:50:35 UTC
 <!--END_SECTION:waka-->
